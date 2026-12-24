@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:layout_marginTop="30dp"
+    tools:context=".DisplayShow">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/materialToolbar"
+        android:layout_width="match_parent"
+        android:background="@color/white"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <ImageView
+                android:id="@+id/back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="5dp"
+                android:layout_weight="1"
+                android:layout_gravity="start"
+                app:srcCompat="@drawable/backan" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="6"
+                android:visibility="invisible"
+                android:layout_gravity="start"
+                app:srcCompat="@drawable/backan" />
+
+            <ImageView
+                android:id="@+id/Zooming"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:visibility="gone"
+                android:layout_marginRight="10dp"
+                android:layout_centerVertical="true"
+                android:src="@drawable/handzoom"
+                />
+            <ImageView
+                android:id="@+id/Zoomout"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:visibility="gone"
+                android:layout_marginRight="10dp"
+                android:layout_centerVertical="true"
+                android:src="@drawable/handzoom"
+                />
+
+            <ImageView
+                android:id="@+id/LIveImage"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:layout_centerVertical="true"
+                app:srcCompat="@drawable/rlove" />
+
+            <ImageView
+                android:id="@+id/ImageShane"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:layout_centerVertical="true"
+                app:srcCompat="@drawable/image_shaer" />
+        </LinearLayout>
+    </com.google.android.material.appbar.MaterialToolbar>
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_below="@id/materialToolbar"
+        android:orientation="vertical"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/cardimagelist"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            >
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+
+                <soup.neumorphism.NeumorphCardView
+                    android:id="@+id/NeumorphCardView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:neumorph_shadowColorLight="@color/black"
+                    app:neumorph_shadowColorDark="@color/black"
+                    style="@style/Widget.Neumorph.CardView"
+                    app:neumorph_shapeType="basin"
+                    >
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:id="@+id/ImageDisplay"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="fitXY"
+                            android:src="@drawable/c6" />
+
+
+                    </RelativeLayout>
+
+
+                </soup.neumorphism.NeumorphCardView>
+            </LinearLayout>
+            <com.jsibbold.zoomage.ZoomageView
+                android:visibility="gone"
+                android:id="@+id/touchImageView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/cadrdesing"
+                android:scaleType="fitCenter"
+                app:zoomage_restrictBounds="true"
+                app:zoomage_animateOnReset="true"
+                app:zoomage_autoCenter="true"
+                app:zoomage_minScale="0.5"
+                app:zoomage_maxScale="4.0"/>
+
+
+        </LinearLayout>
+
+
+
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_alignParentBottom="true"
+            android:layout_below="@+id/cardimagelist"
+            android:layout_weight="7"
+            android:orientation="vertical"
+            >
+            <com.google.android.gms.ads.AdView
+                xmlns:ads="http://schemas.android.com/apk/res-auto"
+                android:id="@+id/adView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_alignParentBottom="true"
+                android:layout_margin="12dp"
+                ads:adSize="BANNER"
+                ads:adUnitId="ca-app-pub-4541295843689944/2760310186" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

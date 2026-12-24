@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@drawable/three_color_curved"
+        tools:context=".Home_Pze">
+
+    <LinearLayout
+        android:layout_marginTop="170dp"
+        android:layout_width="230dp"
+        android:layout_height="230dp"
+        android:gravity="center"
+        android:layout_gravity="center">
+
+        <soup.neumorphism.NeumorphCardView
+            android:layout_margin="15dp"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            app:neumorph_shadowColorLight="#B7C0F4"
+            app:neumorph_shadowColorDark="@color/white"
+            style="@style/Widget.Neumorph.CardView"
+            app:neumorph_shapeType="basin"
+
+            >
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_alignParentTop="true"
+                    android:src="@drawable/appicon"
+                    android:layout_gravity="center"
+                    />
+            </RelativeLayout>
+
+        </soup.neumorphism.NeumorphCardView>
+
+
+
+
+
+    </LinearLayout>
+
+    <soup.neumorphism.NeumorphCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:neumorph_shadowColorLight="#8943EA"
+        app:neumorph_shadowColorDark="#ECD9D9"
+        style="@style/Widget.Neumorph.CardView"
+        app:neumorph_shapeType="basin"
+
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="22dp"
+                android:layout_margin="5dp"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:text="Wellcome to my mehndi Designs"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="18dp"
+                android:gravity="center"
+                android:layout_marginBottom="8dp"
+                android:layout_gravity="center"
+                android:textColor="@color/white"
+                android:textStyle="italic"
+                android:text="One App for All latest my Mehndi Designs"/>
+
+        </LinearLayout>
+    </soup.neumorphism.NeumorphCardView>
+
+
+    <soup.neumorphism.NeumorphCardView
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="70dp"
+        android:layout_marginRight="70dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:neumorph_shadowColorLight="#B7C0F4"
+        app:neumorph_shadowColorDark="@color/white"
+        style="@style/Widget.Neumorph.CardView"
+        app:neumorph_shapeType="basin"
+
+        >
+
+
+        <TextView
+            android:id="@+id/StartApp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="30dp"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:layout_margin="30dp"
+            android:textStyle="bold"
+            android:padding="10dp"
+            android:background="@color/white"
+            android:text="START"/>
+
+    </soup.neumorphism.NeumorphCardView>
+
+</LinearLayout>

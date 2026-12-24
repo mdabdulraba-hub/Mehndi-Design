@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group
+        android:id="@+id/group1"
+
+        >
+        <item
+            android:id="@+id/Homea"
+            android:title="  Home  "
+            android:icon="@drawable/baseline_home_24"
+            android:checkable="true"/>
+
+    <item
+        android:id="@+id/Colora"
+        android:title="Color Mehndi Designs  "
+        android:icon="@drawable/c29"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/Onea"
+        android:title="One Hand MehnDi Designs "
+        android:icon="@drawable/ohand1"
+        android:checkable="true"/>
+
+    <item
+        android:id="@+id/Twoa"
+        android:title="Two Hand MehnDi Designs"
+        android:icon="@drawable/th1"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/Fingera"
+        android:title="Finger Mehndi Designs"
+        android:icon="@drawable/f3"
+        android:checkable="true"/>
+
+        <item
+            android:id="@+id/Simple"
+            android:title="Simple Mehndi Designs"
+            android:icon="@drawable/a1"
+            android:checkable="true"/>
+
+    <item
+        android:id="@+id/Laga"
+        android:title="Lag Mehndi Designs"
+        android:icon="@drawable/a1"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/Fulla"
+        android:title="Full Mehndi Designs"
+        android:icon="@drawable/fo1"
+        android:checkable="true"/>
+
+        <item
+            android:id="@+id/Worda"
+            android:title="Worda Mehndi Designs"
+            android:icon="@drawable/b1"
+            android:checkable="true"/>
+
+        <item
+            android:id="@+id/Babya"
+            android:title="Baby Mehndi Designs"
+            android:icon="@drawable/b1"
+            android:checkable="true"/>
+
+        <item
+            android:id="@+id/Puta"
+            android:title="Ramadan Mehndi Designs"
+            android:icon="@drawable/w1"
+            android:checkable="true"/>
+    </group>
+    <group
+        android:id="@+id/group2"
+        >
+
+    <item
+        android:id="@+id/privacy_policya"
+        android:title="privacy policy"
+        android:icon="@drawable/lock"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/AppSharea"
+        android:title="share"
+        android:icon="@drawable/image_shaer"
+        android:checkable="true"/>
+
+    </group>
+
+    <group>
+        <item
+            android:id="@+id/more"
+            android:title="More Apps"
+            android:icon="@drawable/appmore"
+            android:checkable="true"/>
+
+
+    </group>
+
+
+
+</menu>
